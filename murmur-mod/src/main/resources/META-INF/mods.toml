@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="murmur"
+version="1.0.0"
+displayName="Murmur"
+description='''
+Una esfera pálida que dice ser tu ayudante. Al principio lo es.
+'''
+
+[[dependencies.murmur]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.murmur]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5]"
+    ordering="NONE"
+    side="BOTH"
